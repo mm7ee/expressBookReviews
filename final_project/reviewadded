@@ -1,0 +1,2 @@
+curl -s -b cookies.txt -X PUT 'http://localhost:5000/customer/auth/review/1?review=A%20powerful%20and%20moving%20classic'
+{"message":"The review for the book with ISBN 1 has been added","reviews":{"mutsa":"A powerful and moving classic"}}

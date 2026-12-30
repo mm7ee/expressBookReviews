@@ -1,0 +1,8 @@
+curl -s https://api.github.com/repos/mm7ee/expressBookReviews | grep -E '"(full_name|fork)"'
+  "full_name": "mm7ee/expressBookReviews",
+  "fork": true,
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "fork": false,
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "fork": false,
+
